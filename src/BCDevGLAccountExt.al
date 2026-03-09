@@ -2,35 +2,33 @@ tableextension 88000 "BCDev GL Account Ext" extends "G/L Account"
 {
     fields
     {
-        field(88001; "Approval Status"; Option)
-        {
-            DataClassification = CustomerContent;
-            OptionMembers = New,Pending,Approved,Rejected;
-            OptionCaption = 'New,Pending,Approved,Rejected';
-        }
-        field(88002; "Approval Date"; Date)
+        field(88001; "Pending Approval"; Boolean)
         {
             DataClassification = CustomerContent;
         }
-        field(88003; "Approved By"; Code[50])
+        field(88002; "Approved by User"; Code[50])
         {
             DataClassification = CustomerContent;
             TableRelation = "User Setup";
         }
-        field(88004; "Approval Remarks"; Text[250])
+        field(88003; "Approval Date"; DateTime)
         {
             DataClassification = CustomerContent;
         }
-        field(88005; "Is Existing Account"; Boolean)
+        field(88004; "Last Modified By User"; Code[50])
         {
-            DataClassification = SystemMetadata;
-            InitValue = true;
+            DataClassification = CustomerContent;
+            TableRelation = "User Setup";
         }
     }
 
     trigger OnInsert()
     begin
-        "Is Existing Account" := false;
-        "Approval Status" := "Approval Status"::New;
+        "Last Modified By User" := UserId;
+    end;
+
+    trigger OnModify()
+    begin
+        "Last Modified By User" := UserId;
     end;
 }
