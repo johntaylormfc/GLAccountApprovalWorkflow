@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  bc-test-glapproval:
+    image: mcr.microsoft.com/businesscentral:ltsc2022
+    container_name: bc-test-glapproval
+    environment:
+      - ACCEPT_EULA=Y
+      - USERNAME=admin
+      - PASSWORD=Admin1234
+    ports:
+      - "18080:8080"
+      - "17046:7046"
+      - "17047:7047"
+      - "17048:7048"
+      - "17049:7049"
+    volumes:
+      - bc-test-glapproval:C:/drone
+    network_mode: media-network
+
+volumes:
+  bc-test-glapproval:
+    driver: local

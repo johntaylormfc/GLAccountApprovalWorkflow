@@ -1,0 +1,7 @@
+.alpackages/
+.altestrunner/
+*.app
+*. symbols.app
+.DS_Store
+.vscode/
+*.license
