@@ -1,0 +1,14 @@
+{
+    "al.activeProjectFiles": [
+        "app.json"
+    ],
+    "al.packageCachePath": "./.alpackages",
+    "al.enableCodeAnalysis": true,
+    "al.rules": [
+        {
+            "id": "AA0001",
+            "action": "Error",
+            "description": "This is my rule"
+        }
+    ]
+}

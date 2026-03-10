@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "al",
+            "request": "launch",
+            "name": "Publish to glapprovalwf",
+            "server": "http://192.168.1.228",
+            "port": 19207,
+            "serverInstance": "BC",
+            "tenant": "default",
+            "authentication": "UserPassword",
+            "username": "john",
+            "password": "John1234",
+            "launchBrowser": true,
+            "breakpointConfig": {
+                "updateBreakpointsOnNextDebugSession": true
+            }
+        }
+    ]
+}
