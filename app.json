@@ -1,36 +1,46 @@
 {
-  "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-  "name": "GLAccountApproval",
+  "id": "12345678-1234-1234-1234-123456789012",
+  "name": "G/L Account Approval Workflow",
   "publisher": "BC Dev Limited",
   "version": "1.0.0.0",
-  "brief": "GL Account Approval Workflow",
-  "description": "Requires approval for new GL accounts. Existing accounts are released by default. Uses the Blocked field to prevent posting to unapproved accounts.",
+  "platform": "1.0.0.0",
+  "application": "24.0.0.0",
+  "runtime": "13.0",
+  "description": "Provides approval workflow for G/L Account master data using standard BC approval framework",
   "privacyStatement": "",
   "EULA": "",
   "help": "",
   "url": "",
   "logo": "",
-  "dependencies": [],
-  "screenshots": [],
-  "platform": "1.0.0.0",
-  "application": "27.0.0.0",
-  "idRanges": [
+  "dependencies": [
     {
-      "from": 88000,
-      "to": 88049
+      "id": "63ca2ba4-4d60-41f3-8d26-a6e3e5aa7a7e",
+      "publisher": "Microsoft",
+      "name": "Base Application",
+      "version": "24.0.0.0"
     },
     {
-      "from": 88050,
-      "to": 88099
+      "id": "c1e63f5e-0e26-418e-9f76-0d8b409429e8",
+      "publisher": "Microsoft",
+      "name": "Approval",
+      "version": "24.0.0.0"
+    },
+    {
+      "id": "8827ebc2-2b24-433e-a25f-ae0cb19c792e",
+      "publisher": "Microsoft",
+      "name": "Workflow",
+      "version": "24.0.0.0"
     }
   ],
-  "resourceExposurePolicy": {
-    "allowDebugging": true,
-    "allowDownloadingSource": true,
-    "includeSourceInSymbolFile": true
-  },
-  "runtime": "16.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50099
+    }
+  ],
   "features": [
-    "NoImplicitWith"
-  ]
+    "TranslationFile"
+  ],
+  "supportedCountries": ["GB", "US"],
+  "target": "Cloud,OnPrem"
 }
